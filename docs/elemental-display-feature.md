@@ -133,7 +133,14 @@ interface FloatingChipProps {
 - Mirrors EntityChipsPanel styling
 
 **Element Configuration**:
-```typescript
+The following configuration maps each element type to its visual
+representation (icon, primary color, and border color).  
+Colors are illustrative and can be adjusted to match the UI theme.
+- `color`: Primary UI color for the element
+- `borderColor`: Used for outlines or emphasis
+
+```ts
+
 const ELEMENT_CONFIG: Record<ElementType, { icon: string; color: string; borderColor: string }> = {
   [ElementType.FIRE]: { icon: '🔥', color: '#ff4500', borderColor: '#8b0000' },
   [ElementType.ICE]: { icon: '❄️', color: '#00bfff', borderColor: '#004080' },
